@@ -1,0 +1,30 @@
+### Art. 101 — Geldbußen für Anbieter von KI-Modellen mit allgemeinem Verwendungszweck
+
+**Rechtsakt:** Verordnung (EU) 2024/1689, konsolidierte deutsche Explorer-Fassung (Digital-Omnibus-Änderungen gelten seit 27.7.2026).
+**Karte:** [Art. 101](https://artificialintelligenceact.eu/de/article/101/)
+**Explorer:** https://artificialintelligenceact.eu/de/ai-act-explorer/
+**EUR-Lex (ursprüngliche ABl.-Fassung 12.7.2024):** https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689
+
+**Text (Explorer, Tooltips entfernt):**
+
+1. Die Kommission kann gegen Anbieter von KI-Modellen mit allgemeinem Verwendungszweck Geldbußen von bis zu 3 % ihres gesamten weltweiten Jahresumsatzes im vorangegangenen Geschäftsjahr oder 15 000 000 EUR verhängen, je nachdem, welcher Betrag höher ist, wenn sie feststellt, dass der Anbieter vorsätzlich oder fahrlässig
+
+(a) gegen die einschlägigen Bestimmungen dieser Verordnung verstoßen hat;
+
+(b) der Anforderung eines Dokuments oder von Informationen gemäß Artikel 91 nicht nachgekommen ist oder falsche, unvollständige oder irreführende Informationen bereitgestellt hat;
+
+(c) einer gemäß Artikel 93 geforderten Maßnahme nicht nachgekommen ist;
+
+(d) der Kommission keinen Zugang zu dem KI-Modell mit allgemeinem Verwendungszweck oder dem KI-Modell mit allgemeinem Verwendungszweck mit systemischem Risiko gewährt hat, um eine Bewertung gemäß Artikel 92 durchzuführen.
+
+ Bei der Festsetzung der Höhe der Geldbuße oder des Zwangsgelds wird der Art, der Schwere und der Dauer des Verstoßes sowie den Grundsätzen der Verhältnismäßigkeit und der Angemessenheit gebührend Rechnung getragen. Die Kommission berücksichtigt außerdem Verpflichtungen, die gemäß Artikel 93 Absatz 3 oder in den einschlägigen Praxisleitfäden nach Artikel 56 gemacht wurden.
+
+2. Vor der Annahme einer Entscheidung nach Absatz 1 teilt die Kommission dem Anbieter des KI-Modells mit allgemeinem Verwendungszweck ihre vorläufige Beurteilung mit und gibt ihm Gelegenheit, Stellung zu nehmen.
+
+3. Die gemäß diesem Artikel verhängten Geldbußen müssen wirksam, verhältnismäßig und abschreckend sein.
+
+4. Informationen über gemäß diesem Artikel verhängte Geldbußen werden gegebenenfalls dem KI-Gremium mitgeteilt.
+
+5. Der Gerichtshof der Europäischen Union hat die unbeschränkte Befugnis zur Überprüfung der Entscheidungen der Kommission über die Festsetzung einer Geldbuße gemäß diesem Artikel. Er kann die verhängte Geldbuße aufheben, herabsetzen oder erhöhen.
+
+6. Die Kommission erlässt Durchführungsrechtsakte mit detaillierten Regelungen und Verfahrensgarantien für die Verfahren im Hinblick auf den möglichen Erlass von Beschlüssen gemäß Absatz 1 dieses Artikels. Diese Durchführungsrechtsakte werden gemäß dem in Artikel 98 Absatz 2 genannten Prüfverfahren erlassen.

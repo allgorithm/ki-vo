@@ -1,0 +1,19 @@
+KI-VO Skill
+Copyright (c) 2026 Aleksey Krivonos
+License of the skill (structure, routing, scripts, templates): MIT — see LICENSE.
+
+The statutory texts of Regulation (EU) 2024/1689 (AI Act / KI-VO) are official
+acts of the European Union. They are not licensed under MIT.
+
+- Authentic publication: Official Journal L 2024/1689, CELEX 32024R1689
+  https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689
+- Navigation and consolidated German explorer used as working source:
+  https://artificialintelligenceact.eu/de/ai-act-explorer/
+  (Future of Life Institute; not an EU institution)
+
+Reproduction of EU legal texts follows the EUR-Lex copyright notice. This skill
+is not an official EU publication and is not legal advice.
+
+Digital Omnibus amendments to the AI Act are reflected in the explorer dump
+under `_build/source-explorer.md` (status as fetched: Digital Omnibus in force
+since 27 July 2026).

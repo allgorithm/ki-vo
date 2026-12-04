@@ -1,0 +1,13 @@
+### Art. 75d — Schutzvorkehrungen und weitere Spezifizierung
+
+**Rechtsakt:** Verordnung (EU) 2024/1689, konsolidierte deutsche Explorer-Fassung (Digital-Omnibus-Änderungen gelten seit 27.7.2026).
+**Karte:** [Art. 75d](https://artificialintelligenceact.eu/de/article/75d/)
+**Explorer:** https://artificialintelligenceact.eu/de/ai-act-explorer/
+**EUR-Lex (ursprüngliche ABl.-Fassung 12.7.2024):** https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689
+
+**Text (Explorer, Tooltips entfernt):**
+
+1. Unbeschadet der in dieser Verordnung enthaltenen spezifischeren Verfahrensrechte gilt Artikel 18 der Verordnung (EU) 2019/1020 sinngemäß für Akteure, die gemäß Artikel 75 Absatz 1 dieser Verordnung in die Zuständigkeit des Büros für Künstliche Intelligenz fallen.
+2. Die Verteidigungsrechte und das Recht auf Einsicht in die Akten von Akteuren, die in den Anwendungsbereich von Artikel 75 Absatz 1 fallen, werden in den Verfahren in vollem Umfang gewahrt. Im Hinblick auf den möglichen Erlass von Beschlüssen auf der Grundlage von Artikel 75c Absatz 1 haben diese Akteure das Recht auf Einsicht in die Akten des Büros für Künstliche Intelligenz im Rahmen einer einvernehmlichen Einsichtnahme, vorbehaltlich des berechtigten Interesses des Akteurs oder einer anderen betroffenen Person an der Wahrung ihrer Geschäftsgeheimnisse. Das Büro für Künstliche Intelligenz ist befugt, im Falle von Meinungsverschiedenheiten zwischen den Parteien Beschlüsse über die Bedingungen dieser Einsichtnahme zu fassen. Von der Einsicht in die Akten ausgenommen sind vertrauliche Informationen sowie interne Schriftstücke des Büros für Künstliche Intelligenz, anderer zuständiger Marktüberwachungsbehörden oder anderer öffentlicher Stellen der Mitgliedstaaten. Insbesondere ist die Korrespondenz zwischen dem Büro für Künstliche Intelligenz und diesen Behörden und Stellen von der Akteneinsicht ausgenommen. Die Regelung dieses Absatzes steht der Offenlegung und Nutzung der für den Nachweis einer Zuwiderhandlung notwendigen Informationen durch das Büro für Künstliche Intelligenz in keiner Weise entgegen.
+3. Die Kommission kann Durchführungsrechtsakte zu den praktischen Modalitäten für die Akteneinsicht und die einvernehmliche Offenlegung von Informationen gemäß Absatz 2 erlassen.
+4. Das Büro für Künstliche Intelligenz veröffentlicht die Beschlüsse, die es nach den Artikeln 75b und 75c erlässt. In diesen Veröffentlichungen sind die Namen der beteiligten Unternehmen und der wesentliche Inhalt des Beschlusses, einschließlich der gegebenenfalls verhängten Sanktionen, anzugeben. Bei der Veröffentlichung ist den Rechten und dem berechtigten Interesse aller Personen am Schutz ihrer vertraulichen Informationen Rechnung zu tragen.
