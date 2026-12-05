@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.jpg" alt="KI-VO Skill — EU-Sterne und KI-Chip" width="220">
+</p>
+
 # KI-VO Skill
 
 Enterprise-Skill zur **Verordnung (EU) 2024/1689** (KI-VO / AI Act) für Agenten: Routing, wörtliche Artikel-/Anhangkarten, Klassifizierungsworkflow.
