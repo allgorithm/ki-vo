@@ -195,7 +195,11 @@ def parse(src: str) -> list[dict]:
     matches = list(HEAD_RE.finditer(src))
     items: list[dict] = []
     for i, m in enumerate(matches):
-        end = matches[i + 1].start() if i + 1 < len(matches) else len(src)
+        if i + 1 < len(matches):
+            end = matches[i + 1].start()
+        else:
+            next_h2 = re.search(r"^## ", src[m.end() :], re.M)
+            end = m.end() + next_h2.start() if next_h2 else len(src)
         kind, num, title = m.group(1), m.group(2), m.group(3)
         title = CHROME.sub("", title).strip()
         raw = src[m.end() : end]
